@@ -1,0 +1,6 @@
+Proposed new structure
+
+usage: met2verif [command]
+
+
+met2verif init kdvh_files -i 0:23 -lt 0:66
